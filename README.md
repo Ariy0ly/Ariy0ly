@@ -39,16 +39,6 @@ I’m a Graphic Designer with an interest in UI/UX, branding, and digital experi
 
 ---
 
-### Selected Projects
-
-| Project | Description |
-|---|---|
-| [Tempo Pomodoro](https://github.com/Ariy0ly/tempo-pomodoro) | A simple productivity app. |
-| MORI | An emotional awareness companion concept. |
-| Smart Aggregator Hub | A digital ecosystem for Indonesian UMKM. |
-
----
-
 ### Contribution Graph
 
 <p align="center">
