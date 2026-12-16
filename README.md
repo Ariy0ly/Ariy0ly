@@ -5,7 +5,8 @@
   Hey, I'm Ariyoly.
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">
 </h1>
-**UI/UX Designer · Product Designer · Creative Developer**
+
+UI/UX Designer 
 
 I design digital experiences that balance visual clarity, usability, and functionality.
 
@@ -45,15 +46,6 @@ I design digital experiences that balance visual clarity, usability, and functio
 | [Tempo Pomodoro](https://github.com/Ariy0ly/tempo-pomodoro) | A simple productivity app. |
 | MORI | An emotional awareness companion concept. |
 | Smart Aggregator Hub | A digital ecosystem for Indonesian UMKM. |
-
----
-
-### GitHub Statistics
-
-<p align="left">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Ariy0ly&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ariy0ly&layout=compact&hide_border=true&theme=transparent" />
-</p>
 
 ---
 
