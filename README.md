@@ -1,8 +1,10 @@
 
 <div align="left">
 
-# Hey, I'm Ariyoly.
-
+<h1>
+  Hey, I'm Ariyoly.
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">
+</h1>
 **UI/UX Designer · Product Designer · Creative Developer**
 
 I design digital experiences that balance visual clarity, usability, and functionality.
