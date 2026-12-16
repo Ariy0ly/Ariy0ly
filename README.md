@@ -77,6 +77,3 @@ I design digital experiences that balance visual clarity, usability, and functio
 
 ---
 
-<p align="center">
-  <sub>Designed with curiosity. Built with creativity.</sub>
-</p>
