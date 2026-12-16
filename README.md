@@ -8,7 +8,7 @@
 
 UI/UX Designer 
 
-I design digital experiences that balance visual clarity, usability, and functionality.
+I’m a Graphic Designer with an interest in UI/UX, branding, and digital experiences. Passionate about combining creativity with functionality, I enjoy exploring ideas through design, research, collaborative problem-solving, and staying open to feedback.
 
 [Portfolio](https://ariyoly.framer.website/) · [LinkedIn](https://www.linkedin.com/in/ariyolychristianputra/)
 
